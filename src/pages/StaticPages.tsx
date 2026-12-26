@@ -206,7 +206,10 @@ export function BuildPage() {
         <li>Stack: Vite + React 19 + TypeScript</li>
         <li>Engine: in-browser TF-IDF + rule classifier (not LLM)</li>
         <li>CI/tests: npm run test</li>
-        <li>Public repo: see deploy output README</li>
+        <li>
+          Public repo:{' '}
+          <a href="https://github.com/afuadahmed/bidora-ai-ztl26">github.com/afuadahmed/bidora-ai-ztl26</a>
+        </li>
       </ul>
       <p>Not a Cursor share link — open repository on GitHub after publish.</p>
     </Doc>

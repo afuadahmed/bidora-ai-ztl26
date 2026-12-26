@@ -27,7 +27,7 @@ export function IntakePage() {
         type="button"
         className="btn"
         onClick={() => {
-          const r = params.get('sample') === '1' ? analyzeSampleRfp() : runAnalyst(text)
+          const r = text === SAMPLE_RFP_TEXT ? analyzeSampleRfp() : runAnalyst(text)
           setResult(r)
         }}
       >

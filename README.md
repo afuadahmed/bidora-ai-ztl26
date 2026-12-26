@@ -25,3 +25,10 @@ In-browser segmentation, rule-based obligation classifier, TF-IDF cosine retriev
 Cloudflare Pages with SPA fallback (`public/_redirects`).
 
 Synthetic data only — DeltaBridge Solutions fictional tenant.
+
+## Public links
+
+- App: https://bidora-ai-ztl26.pages.dev/
+- Features: https://bidora-ai-ztl26.pages.dev/features
+- Audit: https://bidora-ai-ztl26.pages.dev/audit
+- Repository: https://github.com/afuadahmed/bidora-ai-ztl26
